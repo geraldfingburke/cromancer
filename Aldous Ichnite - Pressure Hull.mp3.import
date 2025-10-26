@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cn5gfqcwrcdvo"
+path="res://.godot/imported/Aldous Ichnite - Pressure Hull.mp3-d6e031bbd7a32c84d5847f99453fcfdf.mp3str"
+
+[deps]
+
+source_file="res://Aldous Ichnite - Pressure Hull.mp3"
+dest_files=["res://.godot/imported/Aldous Ichnite - Pressure Hull.mp3-d6e031bbd7a32c84d5847f99453fcfdf.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
